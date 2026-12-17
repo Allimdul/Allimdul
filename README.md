@@ -1,198 +1,266 @@
 
 <!--
-  ALLIM — PROFILE README
-  Replace the social links and any details you want to customize.
+    ALLIM'S PERSONAL HOMEPAGE
+    old internet / dark webcore / digital nostalgia
 -->
 
 <div align="center">
 
-  <!-- HEADER -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:080808,50:202020,100:080808&text=allim&fontColor=eeeeee&fontSize=75&fontAlignY=45&animation=fadeIn&stroke=555555&strokeWidth=1" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0b0b0d&height=12" width="100%"/>
 
-  <br/>
+<br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=400&size=14&duration=3000&pause=1000&color=AAAAAA&center=true&vCenter=true&width=500&lines=welcome+to+my+little+corner+of+the+internet;computer+science+student+%40+Brazil;somewhere+between+code+and+curiosity;still+loading...+probably+always+will." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=35&duration=3500&pause=1200&color=C7C7C7&center=true&vCenter=true&width=600&height=55&lines=welcome+to+allim's+world.;you+found+me+on+the+internet." />
 
-  <br/>
+<br/>
 
-  <img src="https://komarev.com/ghpvc/?username=allim&style=flat-square&color=333333&label=visitors" alt="Profile views"/>
+<img src="https://img.shields.io/badge/EST.-2003-242424?style=flat-square&labelColor=111111&color=555555"/>
+<img src="https://img.shields.io/badge/STATUS-online-242424?style=flat-square&labelColor=111111&color=555555"/>
+<img src="https://img.shields.io/badge/LOCATION-brazil-242424?style=flat-square&labelColor=111111&color=555555"/>
+
+<br/><br/>
+
+`[ HOME ]` &nbsp; ` [ ABOUT ] ` &nbsp; `[ INTERESTS ]` &nbsp; `[ LINKS ]`
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=444444&height=1" width="85%"/>
+
+<sub>✶ &nbsp; this is not a professional portfolio. this is my little corner of the internet. &nbsp; ✶</sub>
+
+<br/><br/>
 
 </div>
 
-<br/>
-
-<!-- ABOUT ME -->
-
 <table>
 <tr>
-<td width="62%" valign="top">
+<td width="65%" valign="top">
 
-### `01 / whoami`
+## 01. hello, stranger.
 
-hey, i'm **allim**!
+hey! i'm **allim**.
 
-also known as `allimdul` — just *ludmilla* backwards.
+also known as `allimdul` — ludmilla backwards. a little internet identity that somehow stuck around.
 
-i'm a computer science student from Brazil, currently exploring the world of technology, software development and everything in between.
+i'm a computer science student from Brazil, interested in technology, creative projects and the strange little things that make the internet interesting.
 
-i like understanding how things work, experimenting with ideas and building little things that start as random thoughts.
+i like learning how things work, exploring new ideas and getting carried away by projects that start with a simple "what if?"
 
-still figuring things out, making mistakes and learning along the way.
+i don't have everything figured out. honestly, i don't think i'm supposed to.
 
-**i guess that's what being curious is all about.**
+<sub>currently navigating life, code and everything in between.</sub>
 
 </td>
-<td width="38%" align="center" valign="middle">
+<td width="35%" align="center" valign="middle">
 
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="210" alt="Cat typing on a computer"/>
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="180"/>
+
+<br/><br/>
+
+<sub>lost in the digital world</sub>
 
 <br/>
 
-<sub>somewhere on the internet...</sub>
+`user: allim`
+
+`status: wandering`
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-<!-- CURRENT STATUS -->
+<div align="center">
 
-### `02 / currently.exe`
+<img src="https://capsule-render.vercel.app/api?type=rect&color=444444&height=1" width="85%"/>
+
+### 02. digital diary / current status
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**NOW I'M...**
 
 ```text
-┌──────────────────────────────────────┐
-│  USER: allim                         │
-│  STATUS: online                      │
-│  LOCATION: brazil                    │
-│  OCCUPATION: computer science student│
-│  MODE: learning / experimenting      │
-│  CURRENT MOOD: curious               │
-└──────────────────────────────────────┘
+> studying computer science
+> exploring software development
+> learning about AI
+> collecting random ideas
+> building little projects
 ```
 
-| currently | |
-|:--|:--|
-| studying | Computer Science |
-| exploring | Software Development |
-| interested in | Artificial Intelligence |
-| working on | Personal projects |
-| learning | One thing at a time |
+</td>
+<td width="50%" valign="top">
 
----
+**CURRENTLY INTO...**
 
-<!-- TECH STACK -->
+```text
+> old internet aesthetics
+> digital culture
+> alternative music
+> creative technology
+> late night discoveries
+```
 
-### `03 / tools & technologies`
+</td>
+</tr>
+</table>
 
-<sub>things i use, explore or want to get better at.</sub>
+<br/>
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,windows&theme=dark" alt="Tools and platforms"/>
+### 03. things i find interesting
 
-  <br/><br/>
-
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-171717?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arduino-171717?style=flat-square&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/Problem_Solving-171717?style=flat-square&logo=thealgorithms&logoColor=white" />
+<sub>a few things that make my little world.</sub>
 
 </div>
 
----
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/01-MUSIC-292929?style=flat-square"/>
+<br/><br/>
+music that feels like something.
+</td>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/02-TECH-292929?style=flat-square"/>
+<br/><br/>
+understanding how things work.
+</td>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/03-GAMES-292929?style=flat-square"/>
+<br/><br/>
+digital worlds and escapism.
+</td>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/04-ART-292929?style=flat-square"/>
+<br/><br/>
+beautiful and unusual things.
+</td>
+</tr>
+</table>
 
-<!-- INTERESTS -->
-
-### `04 / beyond the screen`
-
-i'm interested in a lot of things, not just technology.
-
-- music that makes you feel something.
-- alternative culture and visual aesthetics.
-- games, digital worlds and internet nostalgia.
-- photography and little everyday details.
-- random ideas that turn into projects.
-
-<sub>some things just don't fit into a tech stack.</sub>
-
----
-
-<!-- MUSIC -->
-
-### `05 / currently playing`
+<br/>
 
 <div align="center">
 
-  <img src="https://img.shields.io/badge/DEFTONES-111111?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/THE_CURE-111111?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/RADIOHEAD-111111?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/BJÖRK-111111?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/SLOWDIVE-111111?style=for-the-badge&logoColor=white" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=444444&height=1" width="85%"/>
 
-  <br/>
-
-  <sub>music is probably running in the background.</sub>
+### 04. my little record collection
 
 </div>
 
----
+<table>
+<tr>
+<td width="30%" align="center">
+<img src="https://img.shields.io/badge/ON_REPEAT-111111?style=for-the-badge"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/DEFTONES-444444?style=flat-square"/>
+<br/>
+<img src="https://img.shields.io/badge/THE_CURE-444444?style=flat-square"/>
+<br/>
+<img src="https://img.shields.io/badge/RADIOHEAD-444444?style=flat-square"/>
+<br/>
+<img src="https://img.shields.io/badge/BJÖRK-444444?style=flat-square"/>
+<br/>
+<img src="https://img.shields.io/badge/SLOWDIVE-444444?style=flat-square"/>
+</td>
+<td width="70%" valign="middle">
 
-<!-- GITHUB STATS -->
+music has always been one of my favorite ways to experience things.
 
-### `06 / system statistics`
+i tend to gravitate towards melancholic sounds, noisy guitars, dreamy atmospheres and songs that stay in your head long after they end.
+
+<sub>there's always something playing somewhere.</sub>
+
+</td>
+</tr>
+</table>
+
+<br/>
 
 <div align="center">
 
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=allim&show_icons=true&hide_border=true&bg_color=0d1117&title_color=aaaaaa&text_color=999999&icon_color=777777&hide_title=false&rank_icon=github" alt="GitHub statistics"/>
+### 05. tools in my little toolbox
 
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allim&layout=compact&hide_border=true&bg_color=0d1117&title_color=aaaaaa&text_color=999999&langs_count=6" alt="Most used languages"/>
+<sub>things i've used, explored or am currently learning.</sub>
 
-  <br/>
+<br/><br/>
 
-  <img width="75%" src="https://streak-stats.demolab.com?user=allim&theme=dark&hide_border=true&background=0D1117&ring=888888&fire=aaaaaa&currStreakLabel=aaaaaa&sideLabels=999999&dates=666666" alt="GitHub contribution streak"/>
+<img src="https://skillicons.dev/icons?i=windows,git,github,arduino&theme=dark"/>
 
-</div>
+<br/>
 
----
-
-<!-- CONTACT -->
-
-### `07 / find me`
-
-<div align="center">
-
-  <a href="https://github.com/allim">
-    <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <br/><br/>
-
-  <sub>feel free to explore my repositories, leave a suggestion or just say hi.</sub>
+<img src="https://img.shields.io/badge/AI-curious-292929?style=flat-square"/>
+<img src="https://img.shields.io/badge/CREATIVE_CODING-exploring-292929?style=flat-square"/>
+<img src="https://img.shields.io/badge/COMPUTER_SCIENCE-student-292929?style=flat-square"/>
 
 </div>
 
 <br/>
 
-<!-- FOOTER -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=444444&height=1" width="85%"/>
+
+### 06. digital footprint
+
+<sub>some numbers from this little corner of GitHub.</sub>
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=Allimdul&show_icons=true&hide_border=true&bg_color=0d0d0f&title_color=bbbbbb&text_color=999999&icon_color=888888&rank_icon=github"/>
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Allimdul&layout=compact&hide_border=true&bg_color=0d0d0f&title_color=bbbbbb&text_color=999999"/>
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Allimdul&theme=dark&hide_border=true&background=0d0d0f&ring=888888&fire=aaaaaa&currStreakLabel=bbbbbb"/>
+
+</div>
+
+<br/>
 
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,100:252525&height=2&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=444444&height=1" width="85%"/>
 
-  <br/>
+### 07. find me somewhere else
 
-  <sub>「 still loading... probably always will. 」</sub>
+<br/>
 
-  <br/><br/>
+<a href="https://github.com/Allimdul">
+<img src="https://img.shields.io/badge/GITHUB-visit-222222?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-  <img src="https://img.shields.io/badge/END_OF_TRANSMISSION-111111?style=flat-square&logoColor=white"/>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LINKEDIN-connect-222222?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-  <br/><br/>
+<br/><br/>
 
-  <sub>made with curiosity, coffee and a little bit of chaos. ♡</sub>
+<sub>if you found something interesting around here, feel free to say hi.</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0b0b0d&height=12" width="100%"/>
+
+<br/>
+
+`connection unstable. thoughts still loading.`
+
+<br/>
+
+<img src="https://img.shields.io/badge/THANKS_FOR_VISITING-111111?style=flat-square"/>
+
+<br/><br/>
+
+<sub>© allim — somewhere on the internet.</sub>
 
 </div>
+
